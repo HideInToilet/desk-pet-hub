@@ -1,0 +1,23 @@
+# Build outputs
+bin/
+obj/
+
+# Packaged binaries & local exports (attach release exes via GitHub Releases instead of bloating Git history)
+dist/
+dist-standalone/
+exports/
+
+# Intermediate art audit / temporary preview renders
+art_raw/
+qa_previews_standalone/
+
+# IDE & OS files
+.vs/
+.vscode/
+*.user
+*.suo
+*.log
+Thumbs.db
+.DS_Store
+__pycache__/
+*.pyc
